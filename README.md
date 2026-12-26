@@ -32,6 +32,15 @@ const { findings } = auditHtml('<img src="logo.png">');
 console.log(findings[0].message); // "Image element is missing an alt attribute."
 ```
 
+## Command line
+
+Run it from a clone of this repository:
+
+```sh
+npm ci && npm run build
+node dist/bin.js component.html --format text
+```
+
 ## Public API
 
 - `auditHtml(html: string, options?: AuditOptions): AuditResult`
